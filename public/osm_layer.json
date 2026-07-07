@@ -1,8 +1,10 @@
 {
   "name": "OpenStreetMap Standard",
-  "url": "https://tile.thunderforest.com/transport/{z}/{x}/{y}.png?apikey=abac9f085ef4437ab0dbf87430fba44c",
+  "url": "https://tile.thunderforest.com/transport/{z}/{x}/{y}.png?apikey=d7c83eebe68d4e53a4105795687527f2",
   "url_night": "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
   "type_requete": 2,
-  "adresse_requete" : "leonelottou@gmail.com"
+  "adresse_requete" : "leonelottou@gmail.com",
+   "url2": "https://tile.thunderforest.com/transport/{z}/{x}/{y}.png?apikey=abac9f085ef4437ab0dbf87430fba44c",
+   "url3": "https://tile.thunderforest.com/transport/{z}/{x}/{y}.png?apikey=d7c83eebe68d4e53a4105795687527f2"
 
 }
